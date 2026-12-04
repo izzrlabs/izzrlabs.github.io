@@ -7,6 +7,13 @@
     <description>Short, practical write-ups on Java, Spring Boot, and using Claude Code on real codebases.</description>
     <language>en</language>
     <item>
+      <title>Is AI taking entry-level jobs? What the data says so far</title>
+      <link>https://izzrlabs.github.io/blog/ai-entry-level-jobs.html</link>
+      <guid>https://izzrlabs.github.io/blog/ai-entry-level-jobs.html</guid>
+      <pubDate>Fri, 04 Dec 2026 13:30:00 +0000</pubDate>
+      <description>Stanford sees a 19% employment gap for young workers in AI-exposed jobs. The New York Fed mostly blames remote work. What each study measured, and what to do while they disagree.</description>
+    </item>
+    <item>
       <title>Turn a Spring Boot service into an MCP server Claude Code can call (Spring AI 2.1)</title>
       <link>https://izzrlabs.github.io/blog/spring-boot-mcp-server-claude-code.html</link>
       <guid>https://izzrlabs.github.io/blog/spring-boot-mcp-server-claude-code.html</guid>
