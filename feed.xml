@@ -7,6 +7,13 @@
     <description>Short, practical write-ups on Java, Spring Boot, and using Claude Code on real codebases.</description>
     <language>en</language>
     <item>
+      <title>Is AI raising your electricity bill? What the US data says</title>
+      <link>https://izzrlabs.github.io/blog/ai-data-centers-electricity-bills.html</link>
+      <guid>https://izzrlabs.github.io/blog/ai-data-centers-electricity-bills.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:30:00 +0000</pubDate>
+      <description>US power demand is growing again, and data centers are the main reason. PJM’s market monitor puts a price on it. What the data shows, what it does not, and what to watch.</description>
+    </item>
+    <item>
       <title>Is AI taking entry-level jobs? What the data says so far</title>
       <link>https://izzrlabs.github.io/blog/ai-entry-level-jobs.html</link>
       <guid>https://izzrlabs.github.io/blog/ai-entry-level-jobs.html</guid>
