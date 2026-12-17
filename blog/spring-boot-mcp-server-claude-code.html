@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/blog.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,11 +39,14 @@
   </header>
 
   <main id="main">
-    <article class="section">
-      <div class="container prose">
+    <article class="post">
+      <header class="post-head">
         <h1>Turn a Spring Boot service into an MCP server Claude Code can call (Spring AI 2.1)</h1>
-        <p class="post-meta"><time datetime="2026-11-26">November 26, 2026</time> &middot; 5 min read</p>
+        <p class="post-dek">One starter and one @McpTool annotation expose a Spring service over MCP. In Spring AI 2.1.0 you also need protocol=streamable, or /mcp returns 404.</p>
+        <p class="post-meta"><time datetime="2026-11-26">November 26, 2026</time> &middot; 4 min read</p>
+      </header>
 
+      <div class="post-body">
         <p>A coding agent can read your code, but it can't see what your service knows at runtime. MCP (Model Context Protocol) lets it ask: your app publishes tools, and a client such as Claude Code can list and call them. In Spring AI 2.1.0 that takes one starter, one annotated method, and one property that is easy to miss. Without it, <code>/mcp</code> returns 404.</p>
         <p>Everything shown here was run on JDK 17 with Spring AI 2.1.0 and Spring Boot 4.2.0. No LLM API key is involved.</p>
         <h2>Dependencies</h2>
@@ -254,12 +258,17 @@ orders: http://localhost:8089/mcp (HTTP) - <span class="terminal__ok">✔ Connec
         </ul>
         <h2>Where the Claude Code Kit fits</h2>
         <p>If you also want Claude Code set up for the repository itself, the <a href="https://izzrlabs.gumroad.com/l/weloxy" target="_blank" rel="noopener">Claude Code Kit for Java &amp; Spring Boot</a> is a <code>.claude/</code> kit with subagents, skills, slash commands and hooks (including a <code>Stop</code> hook that blocks Claude from finishing a turn while the build is red), 5 <code>CLAUDE.md</code> templates, an example Spring Boot app (Java 21, Spring Boot 4.1.2, 18 passing tests) and a Markdown guide. It's US$ 39, one-time. It is a separate product from this tutorial and does not list an MCP server among its contents.</p>
-
-        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every output in this post came from code that actually ran, and what we did not run is marked. See what else I've <a href="../products.html">built</a>.</p>
-
-
-        <p><a href="index.html">Back to Blog</a></p>
       </div>
+
+      <footer class="post-end">
+        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every output in this post came from code that actually ran, and what we did not run is marked. See what else I've <a href="../products.html">built</a>.</p>
+        <h2>Keep reading</h2>
+        <ul class="more-list">
+            <li><a href="ai-data-centers-electricity-bills.html">Is AI raising your electricity bill? What the US data says</a><span class="post-meta"><time datetime="2026-12-11">December 11, 2026</time></span></li>
+            <li><a href="ai-entry-level-jobs.html">Is AI taking entry-level jobs? What the data says so far</a><span class="post-meta"><time datetime="2026-12-04">December 4, 2026</time></span></li>
+        </ul>
+        <p><a href="index.html">All posts</a></p>
+      </footer>
     </article>
   </main>
 

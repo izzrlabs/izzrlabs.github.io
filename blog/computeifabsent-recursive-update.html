@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/blog.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,11 +39,14 @@
   </header>
 
   <main id="main">
-    <article class="section">
-      <div class="container prose">
+    <article class="post">
+      <header class="post-head">
         <h1>Your computeIfAbsent cache will crash on recursion (HashMap and ConcurrentHashMap)</h1>
-        <p class="post-meta"><time datetime="2026-11-19">November 19, 2026</time> &middot; 5 min read</p>
+        <p class="post-dek">Memoizing a recursive function with computeIfAbsent throws ConcurrentModificationException on HashMap and IllegalStateException on ConcurrentHashMap. Here is why, and the fix.</p>
+        <p class="post-meta"><time datetime="2026-11-19">November 19, 2026</time> &middot; 4 min read</p>
+      </header>
 
+      <div class="post-body">
         <p>Memoizing a recursive function with <code>computeIfAbsent</code> looks like a one-liner. On a <code>HashMap</code> it throws <code>ConcurrentModificationException</code>. On a <code>ConcurrentHashMap</code> it throws <code>IllegalStateException: Recursive update</code>. The fix is three steps: <code>get</code>, compute outside the map, then <code>putIfAbsent</code>.</p>
         <p>Everything below runs as one file, <code>RecursiveMemo.java</code>, with <code>java RecursiveMemo.java</code> (no Maven). The output shown is from Java 17 (same on 21).</p>
         <h2>The innocent version</h2>
@@ -108,12 +112,17 @@ function calls = 1, value = loaded</pre>
         <h2>Where this shows up in interviews</h2>
         <p>"What happens if two threads call <code>computeIfAbsent</code> on the same key?" is a classic Java interview question, and the recursive version is the follow-up that separates people who have read the javadoc from people who have only used the method.</p>
         <p>Chapter 1 of my <a href="https://izzrlabs.gumroad.com/l/kxtubc" target="_blank" rel="noopener">Modern Java &amp; Spring Boot Interview Guide</a> (Core Java &amp; Collections) covers HashMap internals and concurrent collections, and the guide comes with a Maven repository of JUnit 5 tests you can run with <code>mvn test</code>. It's $29, one-time. The code in this post is separate and standalone: copy <code>RecursiveMemo.java</code>, run it, and change it until the exceptions stop surprising you.</p>
-
-        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every rule in this post came from a script that actually runs, not a slide. See what else I've <a href="../products.html">built</a>.</p>
-
-
-        <p><a href="index.html">Back to Blog</a></p>
       </div>
+
+      <footer class="post-end">
+        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every rule in this post came from a script that actually runs, not a slide. See what else I've <a href="../products.html">built</a>.</p>
+        <h2>Keep reading</h2>
+        <ul class="more-list">
+            <li><a href="ai-data-centers-electricity-bills.html">Is AI raising your electricity bill? What the US data says</a><span class="post-meta"><time datetime="2026-12-11">December 11, 2026</time></span></li>
+            <li><a href="ai-entry-level-jobs.html">Is AI taking entry-level jobs? What the data says so far</a><span class="post-meta"><time datetime="2026-12-04">December 4, 2026</time></span></li>
+        </ul>
+        <p><a href="index.html">All posts</a></p>
+      </footer>
     </article>
   </main>
 

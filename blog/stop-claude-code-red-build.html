@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/blog.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,11 +39,14 @@
   </header>
 
   <main id="main">
-    <article class="section">
-      <div class="container prose">
+    <article class="post">
+      <header class="post-head">
         <h1>Stop Claude Code from finishing with a red build</h1>
+        <p class="post-dek">A Stop hook that blocks Claude Code from ending a turn on a red build, with the marker that keeps it from running on sessions that never touched code.</p>
         <p class="post-meta"><time datetime="2026-11-18">November 18, 2026</time> &middot; 5 min read</p>
+      </header>
 
+      <div class="post-body">
         <h2>The problem</h2>
         <p>Claude Code finishes a turn, tells you the feature is done, and the build is red. Nothing in that turn checked it. You find out one of two ways: a few minutes later when CI fails on the pull request, or twenty minutes later when you run the test suite yourself before you push, out of habit, not because Claude asked you to.</p>
         <p>It's not that Claude is careless. It edited files, maybe ran one test it picked on its own, decided the task looked finished, and handed control back to you. Nothing in that loop required the whole suite to pass before the turn could end. A hook can require it instead.</p>
@@ -162,12 +166,17 @@ exit 2  # blocks the Stop: Claude sees this stderr and keeps working instead of 
 
         <h2>Get the hooks</h2>
         <p>This hook, and two others that block an obvious secret before it's written and format a file after an edit, are free and MIT-licensed on GitHub: <a href="https://github.com/izzrlabs/claude-code-java-hooks" target="_blank" rel="noopener">github.com/izzrlabs/claude-code-java-hooks</a>. The Claude Code kit builds on these same three hooks with 3 subagents, 3 skills, 6 slash commands, 5 CLAUDE.md templates, a full multi-module example, and a 7-part guide &mdash; <a href="https://izzrlabs.gumroad.com/l/weloxy" target="_blank" rel="noopener">see it on Gumroad</a>.</p>
-
-        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every rule in this post came from a script that actually runs, not a slide. See what else I've <a href="../products.html">built</a>.</p>
-
-
-        <p><a href="index.html">Back to Blog</a></p>
       </div>
+
+      <footer class="post-end">
+        <p class="author">Israel Duarte, Java engineer &mdash; I write code first and claims second: every rule in this post came from a script that actually runs, not a slide. See what else I've <a href="../products.html">built</a>.</p>
+        <h2>Keep reading</h2>
+        <ul class="more-list">
+            <li><a href="ai-data-centers-electricity-bills.html">Is AI raising your electricity bill? What the US data says</a><span class="post-meta"><time datetime="2026-12-11">December 11, 2026</time></span></li>
+            <li><a href="ai-entry-level-jobs.html">Is AI taking entry-level jobs? What the data says so far</a><span class="post-meta"><time datetime="2026-12-04">December 4, 2026</time></span></li>
+        </ul>
+        <p><a href="index.html">All posts</a></p>
+      </footer>
     </article>
   </main>
 

@@ -4,7 +4,7 @@
     <title>IZZR Labs blog</title>
     <link>https://izzrlabs.github.io/blog/</link>
     <atom:link href="https://izzrlabs.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Short, practical write-ups on Java, Spring Boot, and using Claude Code on real codebases.</description>
+    <description>How AI is changing work, money and everyday life, with every fact linked to its source.</description>
     <language>en</language>
     <item>
       <title>Is AI raising your electricity bill? What the US data says</title>

@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/blog.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,11 +39,14 @@
   </header>
 
   <main id="main">
-    <article class="section">
-      <div class="container prose">
+    <article class="post">
+      <header class="post-head">
         <h1>Is AI raising your electricity bill? What the US data says</h1>
+        <p class="post-dek">US power demand is growing again, and data centers are the main reason. PJM’s market monitor puts a price on it. What the data shows, what it does not, and what to watch.</p>
         <p class="post-meta"><time datetime="2026-12-11">December 11, 2026</time> &middot; 5 min read</p>
+      </header>
 
+      <div class="post-body">
         <p>Every chatbot answer runs on a server in a data center, and every data center runs on the same grid as your fridge. So when people say AI is making electricity more expensive, they are pointing at something real. The harder questions are how much, where, and who pays.</p>
         <p>This post looks at three official US sources. One limit up front: none of them can separate AI from other computing. They count data centers, which also run cloud storage, video and ordinary websites. Opinion comes at the end, labeled as such.</p>
 
@@ -70,21 +74,33 @@
         <p>The monitor has a clear position. &ldquo;Data center loads should pay their own costs and cover their own risks,&rdquo; its report says. It wants large new data centers to bring their own new generation, and to wait in a queue until there is enough capacity to serve them reliably. It also recommended that PJM postpone its December capacity auction. PJM, utilities, state regulators and the companies building data centers do not all agree, and the rules are still being argued.</p>
         <p>Texas shows the other risk. In the March analysis, the EIA modeled a scenario where demand grows faster than expected in regions with many data centers. In ERCOT, the 2027 wholesale price came out 79% higher than in its baseline forecast, because the Texas grid has limited connections to its neighbors. Across the other major hubs, the difference was about 2 dollars per megawatthour. That is a scenario, not a forecast.</p>
 
-        <h2>What we would do with this (opinion)</h2>
+        <section class="callout" aria-label="Opinion">
+          <p class="callout__label">Opinion</p>
+          <h2>What we would do with this</h2>
         <p>This part is the opinion of IZZR Labs, not data.</p>
         <p><strong>Ignore national headlines, look at your region.</strong> The effect is concentrated. A household in the PJM region and one in a slow-growing region are living different stories.</p>
         <p><strong>Watch your state regulator.</strong> In our view, the decision that matters most for households is not how many data centers get built. It is whether rules make large new loads pay for the capacity and wires they need. Those decisions are made in public proceedings that few people follow.</p>
         <p><strong>Treat forecasts with care.</strong> The monitor itself questions the load forecasts behind its own cost numbers. Forecast demand that never shows up can still raise prices for years.</p>
+        </section>
 
-        <h2>What would change our mind (prediction)</h2>
+        <section class="callout" aria-label="Prediction">
+          <p class="callout__label">Prediction</p>
+          <h2>What would change our mind</h2>
         <p>IZZR Labs&rsquo; prediction, and it is only that: by the end of 2027, more US states will have special rates or rules for very large new electricity users, and the cost debate will move from &ldquo;is AI raising prices?&rdquo; to &ldquo;who carries the risk if the demand does not arrive?&rdquo;</p>
         <p>Two things would prove us wrong. One is the monitor&rsquo;s data center cost estimate shrinking in its next reports. The other is the EIA attributing a large part of national price increases to data centers directly, which it has not done so far.</p>
-        <p><em>Sources checked on December 11, 2026.</em></p>
-
-        <p class="author">IZZR Labs</p>
-
-        <p><a href="index.html">Back to Blog</a></p>
+        </section>
+        <p class="post-checked">Sources checked on December 11, 2026.</p>
       </div>
+
+      <footer class="post-end">
+        <p class="author">IZZR Labs</p>
+        <h2>Keep reading</h2>
+        <ul class="more-list">
+            <li><a href="ai-entry-level-jobs.html">Is AI taking entry-level jobs? What the data says so far</a><span class="post-meta"><time datetime="2026-12-04">December 4, 2026</time></span></li>
+            <li><a href="spring-boot-mcp-server-claude-code.html">Turn a Spring Boot service into an MCP server Claude Code can call (Spring AI 2.1)</a><span class="post-meta"><time datetime="2026-11-26">November 26, 2026</time></span></li>
+        </ul>
+        <p><a href="index.html">All posts</a></p>
+      </footer>
     </article>
   </main>
 
